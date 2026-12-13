@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "signatures": [
+    {"id": "full", "name": "Новые письма", "html": "<div><p><span>С уважением,</span></p><p><b>Тест Тестов</b><br>Руководитель отдела</p><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNwaDjwHwAFBAKAPJ4DgAAAAABJRU5ErkJggg==\" width=\"1\" height=\"1\"></div>"},
+    {"id": "short", "name": "Ответы и пересылки", "html": "<div><p>С уважением, Тест Тестов</p></div>"},
+    {"id": "english", "name": "English", "html": "<div><p><span>Best regards,</span></p><p><b>Test Testov</b><br>Head of Department</p><img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"1\" height=\"1\"></div>"}
+  ],
+  "assignments": {"new": "full", "reply": "short", "forward": "short"},
+  "onlyIdentities": ["tester@example.com"],
+  "seedRevision": 1,
+  "bodyFont": "'Source Sans Pro', Arial, sans-serif"
+}

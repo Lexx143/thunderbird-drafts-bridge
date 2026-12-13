@@ -1,0 +1,18 @@
+[
+  {
+    "namespace": "agentFolders",
+    "description": "One privileged call that the WebExtension API lacks: fetch new message headers of a folder from its server.",
+    "functions": [
+      {
+        "name": "update",
+        "type": "function",
+        "async": true,
+        "description": "Synchronise the folder's message list with the server (IMAP SELECT and header fetch). Reads only: moves, deletes and flag changes are not made.",
+        "parameters": [
+          { "name": "folderId", "type": "string" },
+          { "name": "timeoutMs", "type": "integer", "optional": true }
+        ]
+      }
+    ]
+  }
+]
